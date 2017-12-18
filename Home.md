@@ -29,8 +29,11 @@ Execution rules:
 * code MAY contain [OVR](https://github.com/nesbox/TIC-80/wiki/OVR) macro, which is executed 60 times per second, cell #0 is zeroed before it's run
 
 API-specific details:
-* TIC-80's `font`, `print` and `trace` API functions reqiered strings as first argument. Brainfuck version of those APIs require string length as first argument followed by given amount of arguments considered string bytes (e.g. `\trace\+++.++++++++++++++++++++++++++++++.++.+.,` is tracing "!#$" string). If string length is 0, then next argument is used for "%d" sprintf (e.g. `\trace\.++++++++++++++++++++++++++++++.,` is tracing "30" string)
-* Some TIC-80's API functions are not returning any values. In this case memory cells are left as is. It may be requiered to zero current cell manually after `,` command.
+TIC-80's `font`, `print` and `trace` API functions reqiered strings as first argument. 
+* Brainfuck version of those APIs require string length as first argument followed by given amount of arguments considered string bytes (e.g. `\trace\+++.++++++++++++++++++++++++++++++.++.+.,` is tracing "!#$" string). 
+* If string length is 0, then next argument is used for "%d" sprintf (e.g. `\trace\.++++++++++++.,` is tracing "12" string)
+
+Some TIC-80's API functions are not returning any values. In this case memory cells are left as is. It may be requiered to zero current cell manually after `,` command.
 * `mouse` API function currently writes result (x,y,is_pressed) to 3 memory cells
 * `time` API function currently writes result (sec,msec) to 2 memory cells
 * `pmem` API function currently writes result (high,low) to 2 memory cells
