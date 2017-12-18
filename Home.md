@@ -28,7 +28,7 @@ Execution rules:
 * code MAY contain [scanline](https://github.com/nesbox/TIC-80/wiki/scanline) macro, which is executed 136*60 times per second, cell #0 is set to scan line's number before it's run
 * code MAY contain [OVR](https://github.com/nesbox/TIC-80/wiki/OVR) macro, which is executed 60 times per second, cell #0 is zeroed before it's run
 
-API-specific details:
+## API-specific details:
 TIC-80's `font`, `print` and `trace` API functions reqiered strings as first argument. 
 * Brainfuck version of those APIs require string length as first argument followed by given amount of arguments considered string bytes (e.g. `\trace\+++.++++++++++++++++++++++++++++++.++.+.,` is tracing "!#$" string). 
 * If string length is 0, then next argument is used for "%d" sprintf (e.g. `\trace\.++++++++++++.,` is tracing "12" string)
