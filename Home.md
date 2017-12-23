@@ -49,6 +49,7 @@ Run them and hit ESC to read the source code. Download cartridges from [here](ht
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_demo.html - similar to [default cartridge](https://tic.computer/create)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_exit.html - similar to [EXIT API COMMAND DEMO (LUA)](https://tic.computer/play?cart=242)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_font.html - similar to [FONT / LUA](https://tic.computer/play?cart=20)
+* http://lolbot-iichan.github.io/TIC-80/bin/html/bf_fps.html - similar to [FPS](https://tic.computer/play?cart=123)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_mouse2.html - similar to [MOUSE DEMO 2 / LUA](https://tic.computer/play?cart=24)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_mset.html - similar to [MSET DEMO / LUA](https://tic.computer/play?cart=25)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_pmem.html - similar to [PMEM DEMO / LUA](https://tic.computer/play?cart=29)
