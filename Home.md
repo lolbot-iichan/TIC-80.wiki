@@ -41,7 +41,7 @@ Some TIC-80's API functions are not returning any values. In this case memory ce
 ## Brainfuck samples:
 There are some API demos similar to `<API> DEMO / <LANG>` samples from TIC-80's [Demos section](https://tic.computer/play?cat=1)
 
-Run them and hit ESC to read the source code. Download cartridges from [here](https://github.com/lolbot-iichan/TIC-80/tree/master/demos).
+Run them, hit ESC & select "Exit to TIC-80" to read the source code. Download cartridges from [here](https://github.com/lolbot-iichan/TIC-80/tree/master/demos).
 
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_btnp.html - similar to [BTNP DEMO / LUA](https://tic.computer/play?cart=14)
 * http://lolbot-iichan.github.io/TIC-80/bin/html/bf_circ.html - similar to [CIRC DEMO / LUA](https://tic.computer/play?cart=15)
