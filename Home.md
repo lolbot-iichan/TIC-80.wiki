@@ -36,7 +36,8 @@ TIC-80's `font`, `print` and `trace` API functions reqiered strings as first arg
 Some TIC-80's API functions are not returning any values. In this case memory cells are left as is.
 * `mouse` API function currently writes result (x,y,lmb,mmb,rmb) to 5 (five!) memory cells
 * `time` API function currently writes result (sec,msec) to 2 memory cells
-* `pmem` API function uses int16 memory cells, not int32 as in usual TIC80's API
+
+`pmem` API function uses int16 memory cells, not int32 as in usual TIC80's API
 
 ## Brainfuck samples:
 There are some API demos similar to `<API> DEMO / <LANG>` samples from TIC-80's [Demos section](https://tic.computer/play?cat=1)
