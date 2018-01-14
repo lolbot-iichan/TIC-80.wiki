@@ -24,7 +24,7 @@ Another important Brainfuck extention is macros support:
 
 Execution rules:
 * code outside of macro definitions is executed once, before game starts, all cells are zeroed before it's run
-* code MUST contain [Tic](https://github.com/nesbox/TIC-80/wiki/TIC) macro, which is executed 60 times per second, cell #0 is zeroed before it's run
+* code MUST contain [TIC](https://github.com/nesbox/TIC-80/wiki/TIC) macro, which is executed 60 times per second, cell #0 is zeroed before it's run
 * code MAY contain [scanline](https://github.com/nesbox/TIC-80/wiki/scanline) macro, which is executed 136*60 times per second, cell #0 is set to scan line's number before it's run
 * code MAY contain [OVR](https://github.com/nesbox/TIC-80/wiki/OVR) macro, which is executed 60 times per second, cell #0 is zeroed before it's run
 
@@ -33,10 +33,10 @@ TIC-80's `font`, `print` and `trace` API functions reqiered strings as first arg
 * Brainfuck version of those APIs require string length as first argument followed by given amount of arguments considered string bytes (e.g. `\trace\+++.++++++++++++++++++++++++++++++.++.+.,` is tracing "!#$" string). 
 * If string length is 0, then next argument is used for "%d" sprintf (e.g. `\trace\.++++++++++++.,` is tracing "12" string)
 
-Some TIC-80's API functions are not returning any values. In this case memory cells are left as is. It may be requiered to zero current cell manually after `,` command.
-* `mouse` API function currently writes result (x,y,is_pressed) to 3 memory cells
+Some TIC-80's API functions are not returning any values. In this case memory cells are left as is.
+* `mouse` API function currently writes result (x,y,lmb,mmb,rmb) to 5 (five!) memory cells
 * `time` API function currently writes result (sec,msec) to 2 memory cells
-* `pmem` API function currently writes result (high,low) to 2 memory cells
+* `pmem` API function uses int16 memory cells, not int32 as in usual TIC80's API
 
 ## Brainfuck samples:
 There are some API demos similar to `<API> DEMO / <LANG>` samples from TIC-80's [Demos section](https://tic.computer/play?cat=1)
